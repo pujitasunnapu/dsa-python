@@ -63,3 +63,15 @@ Each problem contains:
 Develop the ability to independently recognize patterns,
 design efficient algorithms, and confidently explain
 solutions during technical interviews.
+
+<!-- DSA-PROGRESS:START -->
+## DSA Progress
+
+| Sheet | Solved | Progress |
+|---|---:|---:|
+| [NeetCode 150](./sheets/neetcode-150.md) | 0/150 | 0.0% |
+| [LeetCode Top Interview 150](./sheets/leetcode-top-interview-150.md) | 0/150 | 0.0% |
+| Combined unique problems | 0/223 | 0.0% |
+
+Updated with `python scripts/update_progress.py`.
+<!-- DSA-PROGRESS:END -->
